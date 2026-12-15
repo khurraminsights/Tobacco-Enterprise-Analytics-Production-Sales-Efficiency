@@ -1,5 +1,9 @@
 # Tobacco Enterprise Analytics Dashboard
 
+Sales, production and targets are stored in separate fact tables. Compare them at a shared reporting level before calculating target attainment. Check output and waste independently of sales.
+
+[Tobacco_Enterprise_Analytics_README.pdf](./Tobacco_Enterprise_Analytics_README.pdf) · [Tococco.pbix](./Tococco.pbix)
+
 ### Production & Sales Efficiency — Power BI Analytics
 
 > Sales Performance, Production Efficiency & Target Achievement Analysis using Power BI
@@ -256,18 +260,6 @@ Implementing the proposed recommendations could potentially:
 - Data Visualization
 - Business Process Analysis
 - Performance Monitoring
-
----
-
-## Repository Structure
-
-```
-├── Dashboard.pbix
-├── Dataset/
-├── Screenshots/
-├── Documentation/
-└── README.md
-```
 
 ---
 
